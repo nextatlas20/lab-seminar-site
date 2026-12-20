@@ -5,7 +5,7 @@ affiliation: "Stanford University"
 date: 2026-03-27
 time: "11:00"
 room: "A101"
-status: confirmed
+status: cancelled
 slidesurl: ""
 videourl: ""
 ---

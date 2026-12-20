@@ -6,8 +6,8 @@ date: 2026-02-20
 time: "13:00"
 room: "B42 Seminar Room"
 status: confirmed
-slidesurl: ""
-videourl: ""
+slidesurl: "https://files.example.org/talks/osei-causal-2026.pdf"
+videourl: "https://videos.example.org/talks/osei-causal-2026"
 ---
 
 Daniel Osei discusses recent advances in learning causal representations from purely observational data.
