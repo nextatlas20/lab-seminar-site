@@ -1,0 +1,8 @@
+title: Northbridge AI Seminar Series
+description: Weekly talks on artificial intelligence and machine learning
+baseurl: ""
+url: ""
+collections:
+  talks:
+    output: true
+    permalink: /talks/:name/
